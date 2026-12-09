@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Armonia Studio — Tienda de Audio y Accesorios</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-flex">
+      <div>
+        <h1>Armonia Studio</h1>
+        <p class="tagline">Audio, accesorios y equipo para músicos y creadores</p>
+      </div>
+      <nav aria-label="Navegación principal">
+        <a href="#inicio">Inicio</a>
+        <a href="#ofertas">Ofertas</a>
+        <a href="#catalogo">Catálogo</a>
+        <a href="#carrito">Carrito (<span id="contador-carrito">0</span>)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="inicio" class="hero">
+      <h2>Tu sonido, listo para el escenario y el estudio</h2>
+      <p>
+        Explora nuestro catálogo, agrega artículos al carrito, aprovecha las promociones automáticas
+        y confirma una compra simulada con aviso en Telegram.
+      </p>
+    </section>
+
+    <section id="ofertas" class="ofertas-box">
+      <h3>Promociones aplicadas en el carrito</h3>
+      <ul>
+        <li><strong>1. 15% de descuento en Audífonos de Estudio Pro:</strong> se descuenta el 15% sobre el importe de este producto.</li>
+        <li><strong>2. 2x1 en Cable XLR Balanceado 3m:</strong> por cada 2 unidades pagas solo 1.</li>
+        <li><strong>3. $250 MXN de descuento por compra mínima de $2,000 MXN:</strong> si tu subtotal alcanza $2,000 MXN o más, se restan $250 MXN al total.</li>
+      </ul>
+    </section>
+
+    <section id="catalogo">
+      <h2>Catálogo de productos</h2>
+      <div id="grid-productos" class="grid-productos"></div>
+    </section>
+
+    <section id="carrito" class="carrito-section">
+      <h2>Carrito de compras</h2>
+      <div id="items-carrito"></div>
+
+      <div class="resumen-carrito">
+        <p>Subtotal: <strong id="subtotal-texto">$0.00 MXN</strong></p>
+        <p>Descuentos aplicados: <strong id="descuento-texto">-$0.00 MXN</strong></p>
+        <p class="total-final">Total final: <strong id="total-texto">$0.00 MXN</strong></p>
+        <button id="btn-confirmar" class="btn-primario" disabled>Confirmar compra</button>
+      </div>
+
+      <div id="estado-compra" class="estado-compra" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Armonia Studio · Proyecto Integrador Web + Bot de Telegram</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
