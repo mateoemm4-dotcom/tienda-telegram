@@ -29,7 +29,7 @@ const PRODUCTOS = [
     precio: 550,
     promoTipo: 'ninguna',
     promoTexto: '',
-    imagen: 'https://tse1.mm.bing.net/th/id/OIF.RyErE375ZrvL4InCz0xJiQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3'
+    imagen: 'https://tse1.mm.bing.net/th/id/OIF.RyErE375ZrvL4InChttps://i5.walmartimages.com/asr/3a5f597e-b6bd-41ff-b2a1-c3ce5a832924.271d7ce8a21f1f76352eca261f0213ea.jpeg?odnHeight=612&odnWidth=612&odnBg=FFFFFFz0xJiQ?r=0&rs=1&pid=ImgDetMain&o=7&rm=3'
   }
 ];
 
